@@ -4,7 +4,7 @@
 
 ### Cloud Engineering • Cloud Security • AI Cloud Engineering • AI Cloud Security
 
-Computer Science student at **The City College of New York** building secure, scalable, automated, and production-minded AWS infrastructure.
+Computer Science student at **The City College of New York** focused on building secure, scalable, automated, observable, and production-minded AWS infrastructure.
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/waliur-r-sun-22762a31a/)
 [![GitHub](https://img.shields.io/badge/GITHUB-PROFILE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Waliur003)
@@ -18,13 +18,13 @@ Computer Science student at **The City College of New York** building secure, sc
 
 I am a Computer Science undergraduate focused on building my career in **Cloud Engineering and Cloud Security**, with a growing specialization in **AI Cloud Engineering and AI Cloud Security**.
 
-My portfolio combines cloud infrastructure, Infrastructure as Code, DevOps, DevSecOps, Kubernetes, security automation, detection engineering, serverless architecture, and AI cloud workloads.
+My portfolio combines cloud infrastructure, Infrastructure as Code, Linux, networking, DevOps, DevSecOps, Kubernetes, security automation, detection engineering, serverless architecture, observability, FinOps, troubleshooting, and AI cloud workloads.
 
-I enjoy understanding what happens behind applications — how infrastructure is designed, automated, deployed, scaled, monitored, secured, optimized, and recovered when something fails.
+I enjoy understanding what happens behind applications — how infrastructure is designed, automated, deployed, scaled, monitored, secured, optimized, troubleshot, and recovered when something fails.
 
-My projects go beyond the happy path by considering **least privilege, monitoring, failure handling, scalability, availability, cost control, recovery, observability, and operational readiness**.
+My projects and troubleshooting labs go beyond successful deployment by considering **least privilege, monitoring, failure handling, scalability, availability, cost control, recovery, observability, root-cause analysis, and operational readiness**.
 
-My long-term goal is to become an engineer who can design and operate secure cloud systems while applying the same infrastructure engineering principles to modern AI workloads.
+My long-term goal is to grow from **Cloud Engineering into Cloud Security and secure AI infrastructure**, with strong foundations in AWS architecture, Linux, networking, automation, Kubernetes, troubleshooting, and system design.
 
 ---
 
@@ -128,13 +128,20 @@ My long-term goal is to become an engineer who can design and operate secure clo
 
 ## Certifications
 
-### Cloud & Cloud Security
+### Cloud & Cloud Security — Earned
 
 - ✅ AWS Certified Solutions Architect – Associate
 - ✅ AWS Certified Cloud Practitioner
 - ✅ HashiCorp Certified: Terraform Associate
 - ✅ Certificate of Cloud Security Knowledge — CCSK v5
-- 🚧 AWS Certified Security – Specialty
+
+### AWS & Kubernetes — Planned
+
+- 🚧 AWS Certified AI Practitioner
+- 🚧 AWS Certified Developer – Associate
+- 🚧 AWS Certified Security – Specialty — **Target: January 2028**
+- 🗓️ AWS Certified Solutions Architect – Professional — **Later in career**
+- 🗓️ Certified Kubernetes Administrator — CKA — **Later in career**
 
 ### Cybersecurity
 
@@ -154,13 +161,15 @@ My long-term goal is to become an engineer who can design and operate secure clo
 
 > Credential verification is available through my [LinkedIn profile](https://www.linkedin.com/in/waliur-r-sun-22762a31a/).
 
+> My focus is not certification collection alone. Certifications support my learning, while my primary emphasis remains hands-on AWS troubleshooting, Linux, networking, Infrastructure as Code, Kubernetes, system design, security, and practical engineering experience.
+
 ---
 
 ## Cloud Engineering Portfolio
 
-My cloud engineering portfolio focuses on designing, automating, operating, monitoring, and securing AWS infrastructure across **disaster recovery, networking, serverless systems, containers, Kubernetes, CI/CD, observability, FinOps, reliability engineering, and AI-powered cloud workloads**.
+My cloud engineering portfolio focuses on designing, automating, operating, monitoring, troubleshooting, and securing AWS infrastructure across **disaster recovery, networking, serverless systems, containers, Kubernetes, CI/CD, observability, FinOps, reliability engineering, and AI-powered cloud workloads**.
 
-Each project is built to strengthen a different part of cloud engineering rather than repeating the same architecture. I focus on understanding **why each AWS service is used, how components communicate, what can fail, how the system is monitored, how costs are controlled, and how the infrastructure can be reproduced and improved using automation and Infrastructure as Code**.
+Each project strengthens a different part of cloud engineering rather than repeating the same architecture. I focus on understanding **why each AWS service is used, how components communicate, what can fail, how failures are investigated, how systems are monitored, how costs are controlled, and how infrastructure can be reproduced using automation and Infrastructure as Code**.
 
 | Project | Engineering Focus |
 |---|---|
@@ -174,15 +183,14 @@ Each project is built to strengthen a different part of cloud engineering rather
 | [Kubernetes Fortress](https://github.com/Waliur003/eks-kubernetes-fortress-identity-federation) | Amazon EKS, Docker, Helm, Terraform, ingress, autoscaling, workload identity, networking, and observability |
 | [AI Meeting Analyst Pipeline](https://github.com/Waliur003/serverless-ai-meeting-analyst-pipeline) | S3, SQS, Lambda, Amazon Transcribe, Bedrock, DynamoDB, asynchronous processing, retries, and event-driven architecture |
 | [Conversion King AI Web Application](https://github.com/Waliur003/aws-multi-az-alb-ec2-conversion-king) | Multi-AZ EC2 architecture, Application Load Balancer, Auto Scaling, RDS, ElastiCache, Bedrock, CloudWatch, SNS, scalability, and high availability |
-| [Cloud Cost Calculator](https://github.com/Waliur003/aws-cloud-cost-intelligence-finops) | AWS Cost Explorer, Lambda, EventBridge, CloudWatch billing metrics, tiered alarms, SNS notifications, S3 dashboarding, FinOps, spend analysis, and proactive cloud cost governance |
-| [Website Uptime Monitor](https://github.com/Waliur003/aws-serverless-uptime-latency-monitor) | EventBridge scheduled synthetic checks, Lambda, HTTP/TLS validation, latency monitoring, content verification, DynamoDB history, SNS incident alerts, S3 dashboards, uptime measurement, and SRE observability |
-| 🚧 AI Customer Service Bot | API Gateway, Lambda, DynamoDB conversation state, Amazon Bedrock, input/output validation, rate limiting, CloudWatch monitoring, SNS escalation, and human-support fallback workflows |
-| 🚧 AI Inventory Tracker | EC2-hosted application, RDS MySQL, POS/webhook integration, inventory transactions, Amazon Bedrock demand analysis, EventBridge scheduling, SES reporting, and business-focused cloud architecture |
-| 🚧 Intelligent Doc Engine — Enterprise Capstone | S3 document ingestion, Lambda orchestration, Amazon Textract, Bedrock/SageMaker embeddings, OpenSearch vector retrieval, DynamoDB metadata, semantic search, RAG architecture, monitoring, and MLOps feedback workflows |
+| [Cloud Cost Calculator](https://github.com/Waliur003/aws-cloud-cost-intelligence-finops) | AWS Cost Explorer, Lambda, EventBridge, CloudWatch billing metrics, alarms, SNS, S3 dashboards, FinOps, spend analysis, and proactive cloud cost governance |
+| [Website Uptime Monitor](https://github.com/Waliur003/aws-serverless-uptime-latency-monitor) | EventBridge synthetic checks, Lambda, HTTP/TLS validation, latency monitoring, DynamoDB history, SNS incident alerts, S3 dashboards, uptime measurement, and SRE observability |
 
 ---
 
 ## AI Cloud Engineering Portfolio
+
+My AI cloud engineering work focuses on applying traditional infrastructure engineering principles — **reliability, scalability, security, observability, cost control, asynchronous processing, and automation** — to modern generative AI workloads.
 
 | Project | AI Cloud Engineering Focus |
 |---|---|
@@ -196,6 +204,8 @@ Each project is built to strengthen a different part of cloud engineering rather
 ---
 
 ## Cloud Security Engineering Portfolio
+
+My cloud security projects focus on securing AWS infrastructure through **identity controls, encryption, detection, compliance, container security, DevSecOps, incident response, zero-trust architecture, and security monitoring**.
 
 | Project | Security Focus |
 |---|---|
@@ -223,13 +233,39 @@ Each project is built to strengthen a different part of cloud engineering rather
 
 ---
 
+## AWS Troubleshooting & Production Operations
+
+Alongside architecture projects, I am building dedicated troubleshooting repositories to practice **production-inspired AWS failures, investigation, root-cause analysis, remediation, verification, and recovery**.
+
+The labs cover core infrastructure, networking, serverless, containers, databases, monitoring, Infrastructure as Code, and cloud security services.
+
+My troubleshooting approach focuses on:
+
+- Reproducing realistic AWS failures
+- Investigating symptoms before changing configuration
+- Using AWS CLI and Linux troubleshooting tools
+- Inspecting logs, metrics, routes, policies, permissions, and service configuration
+- Identifying the actual root cause instead of applying random fixes
+- Remediating the failure
+- Verifying recovery
+- Documenting evidence and lessons learned
+- Understanding how the issue could be prevented in production
+
+The goal is not simply to complete hundreds of labs, but to become comfortable answering:
+
+> **What failed, why did it fail, how do I prove the root cause, how do I safely fix it, and how do I prevent it from happening again?**
+
+---
+
 ## Production-Minded Engineering Principles
 
-My projects are designed to demonstrate more than successful deployment. I focus on:
+My projects and labs are designed to demonstrate more than successful deployment. I focus on:
 
 - Least-privilege IAM
 - Encryption at rest and in transit
 - Monitoring, logging, and alerting
+- Root-cause analysis
+- Failure isolation
 - Error handling and retry strategies
 - Backup retention and lifecycle policies
 - Infrastructure as Code
@@ -237,19 +273,55 @@ My projects are designed to demonstrate more than successful deployment. I focus
 - Scalability and availability
 - Cost controls and safe teardown
 - Architecture documentation
+- Recovery and verification
 - Limitations and future improvements
+
+---
+
+## GitHub Statistics & Activity Rank
+
+<div align="center">
+
+[![Waliur's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Waliur003&show_icons=true&include_all_commits=true&count_private=false&hide_border=true&theme=github_dark)](https://github.com/Waliur003)
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Waliur003&layout=compact&hide_border=true&theme=github_dark)](https://github.com/Waliur003)
+
+</div>
+
+> The GitHub Stats rank is generated by the third-party **GitHub Readme Stats** project using public GitHub activity such as commits, pull requests, issues, reviews, stars, and followers. It is not an official GitHub ranking.
 
 ---
 
 ## Current Goals
 
-- Complete the final Cloud Engineering projects
-- Complete the AI Cloud Security portfolio
-- Deepen Linux, networking, Kubernetes, Terraform, and cloud troubleshooting skills
+- Deepen AWS production troubleshooting and root-cause analysis
+- Strengthen Linux and cloud networking fundamentals
+- Continue mastering Terraform, Docker, Kubernetes, and CI/CD
 - Strengthen cloud system design and architecture decision-making
-- Deepen my understanding of every architecture and security decision
-- Prepare for AWS Certified Security – Specialty after gaining more professional cloud experience
-- Secure a cloud engineering, infrastructure, DevOps, platform engineering, or cloud security internship
+- Understand the trade-offs behind every architecture and security decision
+- Complete the AI Cloud Security portfolio
+- Prepare for **AWS Certified AI Practitioner**
+- Prepare for **AWS Certified Developer – Associate**
+- Prepare for **AWS Certified Security – Specialty in January 2028**
+- Secure one meaningful cloud, infrastructure, DevOps, platform, IT systems, or cloud security internship before graduation
+- Transition into a full-time Cloud Engineering / Infrastructure role after graduation
+- Pursue **AWS Solutions Architect – Professional** and **CKA** later as professional experience grows
+
+---
+
+## Career Direction
+
+```text
+Cloud Engineering
+        ↓
+Cloud Security Engineering
+        ↓
+Secure AI Cloud Infrastructure
+        ↓
+Cloud / Security Architecture
+```
+
+My current focus is building the engineering depth required for the first stage rather than rushing directly toward senior-level titles.
 
 ---
 
@@ -269,6 +341,6 @@ My projects are designed to demonstrate more than successful deployment. I focus
 
 <div align="center">
 
-### Building secure, scalable, automated, and intelligent cloud systems — one architecture at a time.
+### Building secure, scalable, automated, observable, and resilient cloud systems — one architecture and one failure at a time.
 
 </div>
