@@ -1,10 +1,11 @@
+
 <div align="center">
 
 # Hi, I'm Waliur Sun 👋
 
 ### Cloud Engineering • Cloud Security • AI Cloud Engineering • AI Cloud Security
 
-Computer Science student at **The City College of New York** focused on building secure, scalable, automated, observable, and production-minded AWS infrastructure.
+Computer Science undergraduate at **The City College of New York** (**expected graduation: May 2028**) focused on designing, securing, automating, and troubleshooting AWS infrastructure.
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/waliur-r-sun-22762a31a/)
 [![GitHub](https://img.shields.io/badge/GITHUB-PROFILE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Waliur003)
@@ -16,7 +17,7 @@ Computer Science student at **The City College of New York** focused on building
 
 ## About Me
 
-I am a Computer Science undergraduate focused on building my career in **Cloud Engineering and Cloud Security**, with a growing specialization in **AI Cloud Engineering and AI Cloud Security**.
+I am a Computer Science undergraduate (**expected graduation: May 2028**) preparing for early-career roles in **Cloud Engineering, Cloud Operations, and Infrastructure**, with long-term interests in **Cloud Security, AI Cloud Engineering, and secure AI infrastructure**.
 
 My portfolio combines cloud infrastructure, Infrastructure as Code, Linux, networking, DevOps, DevSecOps, Kubernetes, security automation, detection engineering, serverless architecture, observability, FinOps, troubleshooting, and AI cloud workloads.
 
@@ -24,7 +25,7 @@ I enjoy understanding what happens behind applications — how infrastructure is
 
 My projects and troubleshooting labs go beyond successful deployment by considering **least privilege, monitoring, failure handling, scalability, availability, cost control, recovery, observability, root-cause analysis, and operational readiness**.
 
-My long-term goal is to grow from **Cloud Engineering into Cloud Security and secure AI infrastructure**, with strong foundations in AWS architecture, Linux, networking, automation, Kubernetes, troubleshooting, and system design.
+My goal is to grow from **Cloud Engineering and Operations into Cloud Security and secure AI infrastructure**, with strong foundations in AWS architecture, Linux, networking, automation, Kubernetes, troubleshooting, and system design.
 
 ---
 
@@ -128,17 +129,18 @@ My long-term goal is to grow from **Cloud Engineering into Cloud Security and se
 
 ## Certifications
 
-### Cloud & Cloud Security — Earned
+### Cloud, AI & Cloud Security — Earned
 
 - ✅ AWS Certified Solutions Architect – Associate
 - ✅ AWS Certified Cloud Practitioner
+- ✅ AWS Certified AI Practitioner
 - ✅ HashiCorp Certified: Terraform Associate
 - ✅ Certificate of Cloud Security Knowledge — CCSK v5
 
 ### AWS & Kubernetes — Planned
 
-- 🚧 AWS Certified AI Practitioner
-- 🚧 AWS Certified Developer – Associate
+- 🚧 AWS Certified Developer – Associate — **Target: December 2026**
+- 🚧 AWS Certified CloudOps Engineer – Associate — **Target: Spring 2027**
 - 🚧 AWS Certified Security – Specialty — **Target: January 2028**
 - 🗓️ AWS Certified Solutions Architect – Professional — **Later in career**
 - 🗓️ Certified Kubernetes Administrator — CKA — **Later in career**
@@ -235,25 +237,63 @@ My cloud security projects focus on securing AWS infrastructure through **identi
 
 ## AWS Troubleshooting & Production Operations
 
-Alongside architecture projects, I am building dedicated troubleshooting repositories to practice **production-inspired AWS failures, investigation, root-cause analysis, remediation, verification, and recovery**.
+I maintain a **30-repository troubleshooting roadmap covering 330 planned, production-inspired scenarios**. The work spans AWS infrastructure, networking, monitoring, serverless, containers, IaC, and cloud security. **This is a learning roadmap, not a claim that every lab is complete.**
 
-The labs cover core infrastructure, networking, serverless, containers, databases, monitoring, Infrastructure as Code, and cloud security services.
+Each hands-on lab aims to reproduce a failure, collect AWS CLI/Linux evidence, identify its root cause, apply a controlled fix, verify recovery, and document cleanup and prevention. IAM troubleshooting is integrated across services rather than presented as a separate repository.
 
-My troubleshooting approach focuses on:
+### Phase 1 — Core AWS Infrastructure
 
-- Reproducing realistic AWS failures
-- Investigating symptoms before changing configuration
-- Using AWS CLI and Linux troubleshooting tools
-- Inspecting logs, metrics, routes, policies, permissions, and service configuration
-- Identifying the actual root cause instead of applying random fixes
-- Remediating the failure
-- Verifying recovery
-- Documenting evidence and lessons learned
-- Understanding how the issue could be prevented in production
+| Troubleshooting repository | Focus |
+|---|---|
+| `aws-s3-troubleshooting-labs` | **Amazon S3:** Bucket/object access errors, S3 policies, encryption, lifecycle rules, event notifications, and replication. |
+| `aws-ec2-troubleshooting-labs` | **Amazon EC2:** Instance startup, SSH, status checks, resource pressure, instance profiles, networking, and recovery. |
+| `aws-vpc-troubleshooting-labs` | **Amazon VPC:** Routing, public/private subnets, security groups, NACLs, NAT, endpoints, peering, and flow logs. |
+| `aws-elb-troubleshooting-labs` | **Elastic Load Balancing:** ALB/NLB connectivity, target health, HTTP 502/503/504 errors, listeners, TLS, and timeouts. |
+| `aws-ebs-troubleshooting-labs` | **Amazon EBS:** Volume attachment and mounting, filesystem capacity, resizing, snapshots, encryption, and performance. |
+| `aws-rds-troubleshooting-labs` | **Amazon RDS:** Database connectivity, authentication, storage/CPU limits, connection pressure, replicas, and failover. |
+| `aws-route53-troubleshooting-labs` | **Route 53:** DNS records, hosted zones, caching, health checks, split-horizon DNS, and routing failover. |
 
-The goal is not simply to complete hundreds of labs, but to become comfortable answering:
+### Phase 2 — Monitoring, Serverless & Event-Driven Systems
 
-> **What failed, why did it fail, how do I prove the root cause, how do I safely fix it, and how do I prevent it from happening again?**
+| Troubleshooting repository | Focus |
+|---|---|
+| `aws-cloudwatch-troubleshooting-labs` | **Amazon CloudWatch:** Missing logs/metrics, agent failures, alarm configuration, notifications, retention, and Logs Insights. |
+| `aws-cloudtrail-troubleshooting-labs` | **AWS CloudTrail:** Missing audit events, trail delivery, S3/KMS permissions, multi-Region logging, and API investigations. |
+| `aws-lambda-troubleshooting-labs` | **AWS Lambda:** Runtime/handler errors, permissions, VPC access, timeouts, memory, throttling, retries, and DLQs. |
+| `aws-api-gateway-troubleshooting-labs` | **Amazon API Gateway:** HTTP 403/404/500/504 errors, Lambda integrations, CORS, authorizers, throttling, and custom domains. |
+| `aws-dynamodb-troubleshooting-labs` | **Amazon DynamoDB:** Table/key errors, access control, throttling, conditional writes, GSIs, Streams, and hot partitions. |
+| `aws-sqs-troubleshooting-labs` | **Amazon SQS:** Message delivery, visibility timeouts, duplicates, FIFO deduplication, DLQs, and processing backlogs. |
+| `aws-sns-troubleshooting-labs` | **Amazon SNS:** Publish permissions, subscriptions, delivery failures, message filtering, and SNS integrations. |
+| `aws-eventbridge-troubleshooting-labs` | **Amazon EventBridge:** Event rules/patterns, schedules, target permissions, DLQs, archives, cross-account events, and Pipes. |
+| `aws-step-functions-troubleshooting-labs` | **AWS Step Functions:** State-machine failures, timeouts, JSONPath, permissions, retries, catch handling, and execution history. |
+
+### Phase 3 — Containers, Kubernetes & Infrastructure as Code
+
+| Troubleshooting repository | Focus |
+|---|---|
+| `aws-ecr-troubleshooting-labs` | **Amazon ECR:** Docker authentication, image push/pull, repository policies, vulnerabilities, replication, and signatures. |
+| `aws-ecs-troubleshooting-labs` | **Amazon ECS & Fargate:** Task launch failures, image pulls, networking, health checks, roles, secrets, logs, and deployment rollbacks. |
+| `aws-eks-troubleshooting-labs` | **Amazon EKS:** Cluster/node access, VPC CNI, workload identity, AWS load balancing, EBS CSI, DNS, and autoscaling. |
+| `aws-cloudformation-troubleshooting-labs` | **AWS CloudFormation:** Template validation, deployment dependencies, stack rollback, drift, updates, and deletion failures. |
+| `aws-terraform-troubleshooting-labs` | **Terraform on AWS:** AWS provider auth, variables, planning, remote state, locking, drift, imports, modules, and safe changes. |
+
+### Phase 4 — Cloud Security & Advanced Operations
+
+| Troubleshooting repository | Focus |
+|---|---|
+| `aws-kms-troubleshooting-labs` | **AWS KMS:** Key policies, encrypt/decrypt permissions, grants, cross-account usage, rotation, and encryption context. |
+| `aws-secrets-manager-troubleshooting-labs` | **AWS Secrets Manager:** Secret retrieval, IAM/KMS access, rotation, versioning, endpoints, and accidental exposure. |
+| `aws-guardduty-troubleshooting-labs` | **Amazon GuardDuty:** Threat findings, suspicious credentials/network activity, protection coverage, alerts, and response workflows. |
+| `aws-config-troubleshooting-labs` | **AWS Config:** Recorder/delivery failures, compliance rules, evaluations, aggregators, history, and remediation. |
+| `aws-waf-troubleshooting-labs` | **AWS WAF:** Blocked legitimate requests, rule matching, allowlists, rate limits, managed-rule false positives, and logs. |
+| `aws-cloudfront-troubleshooting-labs` | **Amazon CloudFront:** Origin errors, access control, caching, certificates, signed URLs, WAF, and origin failover. |
+| `aws-cognito-troubleshooting-labs` | **Amazon Cognito:** Authentication flows, JWT validation, OAuth redirect errors, group access, MFA, and Lambda triggers. |
+| `aws-ssm-troubleshooting-labs` | **AWS Systems Manager:** Managed-node registration, Session Manager, agents, endpoints, Run Command, parameters, and automation. |
+| `aws-backup-troubleshooting-labs` | **AWS Backup:** Backup jobs/plans, vault access, encryption, restore, cross-account copies, retention, and Vault Lock. |
+
+> **Lab methodology:** Reproduce → Observe → Investigate → Identify root cause → Remediate → Verify → Document → Clean up.
+
+> Repository names above describe the roadmap. Individual repositories and lab documentation may be at different stages of completion; browse my [GitHub profile](https://github.com/Waliur003?tab=repositories) for available work.
 
 ---
 
@@ -278,7 +318,7 @@ My projects and labs are designed to demonstrate more than successful deployment
 
 ---
 
-## GitHub Statistics & Activity Rank
+## GitHub Activity
 
 <div align="center">
 
@@ -288,7 +328,7 @@ My projects and labs are designed to demonstrate more than successful deployment
 
 </div>
 
-> The GitHub Stats rank is generated by the third-party **GitHub Readme Stats** project using public GitHub activity such as commits, pull requests, issues, reviews, stars, and followers. It is not an official GitHub ranking.
+> GitHub activity cards are generated by a third-party service and may not reflect all private contributions or current activity.
 
 ---
 
@@ -298,12 +338,13 @@ My projects and labs are designed to demonstrate more than successful deployment
 - Strengthen Linux and cloud networking fundamentals
 - Continue mastering Terraform, Docker, Kubernetes, and CI/CD
 - Strengthen cloud system design and architecture decision-making
+- Explore AI-assisted cloud operations and secure agent workflows through focused projects
 - Understand the trade-offs behind every architecture and security decision
-- Complete the AI Cloud Security portfolio
-- Prepare for **AWS Certified AI Practitioner**
-- Prepare for **AWS Certified Developer – Associate**
+- Continue building selected AI Cloud Security projects with an emphasis on safe agent/tool integration
+- Prepare for **AWS Certified Developer – Associate (December 2026)**
+- Prepare for **AWS Certified CloudOps Engineer – Associate (Spring 2027)**
 - Prepare for **AWS Certified Security – Specialty in January 2028**
-- Secure one meaningful cloud, infrastructure, DevOps, platform, IT systems, or cloud security internship before graduation
+- Secure one meaningful **2027–2028 internship** in cloud, infrastructure, DevOps, platform, IT systems, or cloud security before graduation (**May 2028**)
 - Transition into a full-time Cloud Engineering / Infrastructure role after graduation
 - Pursue **AWS Solutions Architect – Professional** and **CKA** later as professional experience grows
 
@@ -326,6 +367,8 @@ My current focus is building the engineering depth required for the first stage 
 ---
 
 ## Let's Connect
+
+I welcome conversations about **cloud infrastructure, AWS troubleshooting, cloud security, and internship opportunities**.
 
 <div align="center">
 
