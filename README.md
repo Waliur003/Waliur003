@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # Hi, I'm Waliur Sun 👋
@@ -238,106 +239,15 @@ My upcoming AI cloud security work focuses on securing generative AI application
 
 ## AWS Troubleshooting & Production Operations
 
-Alongside my architecture and security projects, I am developing a structured **AWS troubleshooting portfolio organized into 30 repositories and 330 planned lab scenarios**.
+I maintain a dedicated [**AWS Cloud Troubleshooting Portfolio**](https://github.com/Waliur003/aws-cloud-troubleshooting-portfolio) covering **30 service-focused repositories and 330 planned production-inspired troubleshooting scenarios**.
 
-These hands-on, production-inspired exercises focus on investigating AWS infrastructure failures, understanding root causes, applying controlled remediation, verifying recovery, and documenting operational lessons.
+The portfolio covers AWS infrastructure, networking, databases, serverless systems, containers, Kubernetes, Infrastructure as Code, observability, and cloud security.
 
-My troubleshooting workflow emphasizes:
+My hands-on labs focus on **AWS CLI, Linux, Bash, root-cause analysis, incident investigation, remediation, recovery verification, and operational security**.
 
-- Reproducing realistic AWS failure scenarios
-- Investigating symptoms before modifying infrastructure
-- Using AWS CLI, Linux, Bash, and diagnostic utilities
-- Examining logs, metrics, networking, policies, and permissions
-- Identifying and documenting root causes
-- Applying appropriate remediation and rollback procedures
-- Verifying recovery and system health
-- Considering security, availability, operational costs, and cleanup
-- Writing incident-style technical documentation
+### 🔗 [Explore My AWS Cloud Troubleshooting Portfolio](https://github.com/Waliur003/aws-cloud-troubleshooting-portfolio)
 
-The repositories are organized by AWS service and engineering discipline. **Individual repositories and labs are at different stages of completion.**
-
-### Phase 1 — Core AWS Infrastructure & Networking
-
-| Troubleshooting Repository | Engineering Focus |
-|---|---|
-| [Amazon S3 Troubleshooting Labs](https://github.com/Waliur003/aws-s3-troubleshooting-labs) | Bucket/object access errors, IAM and bucket policies, encryption, versioning, lifecycle, event notifications, and replication |
-| [Amazon EC2 Troubleshooting Labs](https://github.com/Waliur003/aws-ec2-troubleshooting-labs) | Instance startup, SSH failures, security groups, user data, system health, storage capacity, networking, and recovery |
-| [Amazon VPC Troubleshooting Labs](https://github.com/Waliur003/aws-vpc-troubleshooting-labs) | Public/private subnet connectivity, route tables, security groups, NACLs, NAT, endpoints, VPC peering, DNS, and Flow Logs |
-| [Elastic Load Balancing Troubleshooting Labs](https://github.com/Waliur003/aws-elb-troubleshooting-labs) | ALB/NLB connectivity, unhealthy targets, HTTP 502/503/504 errors, health checks, listeners, TLS, and idle timeouts |
-| [Amazon EBS Troubleshooting Labs](https://github.com/Waliur003/aws-ebs-troubleshooting-labs) | EBS attachment, Linux mounting, filesystem failures, resizing, snapshots, encryption, performance, and recovery |
-| [Amazon RDS Troubleshooting Labs](https://github.com/Waliur003/aws-rds-troubleshooting-labs) | Database connectivity, authentication, security groups, storage, CPU, connection limits, read replicas, backups, and Multi-AZ failover |
-| [Amazon Route 53 Troubleshooting Labs](https://github.com/Waliur003/aws-route53-troubleshooting-labs) | DNS resolution, incorrect records, TTL, hosted zones, health checks, alias routing, DNS failover, and Resolver problems |
-
-### Phase 2 — Monitoring, Automation & Serverless
-
-| Troubleshooting Repository | Engineering Focus |
-|---|---|
-| [Amazon CloudWatch Troubleshooting Labs](https://github.com/Waliur003/aws-cloudwatch-troubleshooting-labs) | CloudWatch agent failures, missing logs/metrics, custom metrics, alarms, log retention, metric filters, and Logs Insights |
-| [AWS CloudTrail Troubleshooting Labs](https://github.com/Waliur003/aws-cloudtrail-troubleshooting-labs) | Missing audit events, trail configuration, S3 delivery failures, KMS encryption, multi-Region logging, API investigations, and log integrity |
-| [AWS Lambda Troubleshooting Labs](https://github.com/Waliur003/aws-lambda-troubleshooting-labs) | Runtime and handler errors, timeouts, IAM permissions, VPC connectivity, dependencies, throttling, retries, and dead-letter queues |
-| [Amazon API Gateway Troubleshooting Labs](https://github.com/Waliur003/aws-api-gateway-troubleshooting-labs) | API 403/404/500/504 errors, Lambda integrations, CORS, authentication, API keys, usage plans, throttling, and custom domains |
-| [Amazon DynamoDB Troubleshooting Labs](https://github.com/Waliur003/aws-dynamodb-troubleshooting-labs) | Table and key errors, IAM permissions, throughput throttling, conditional writes, GSI queries, Streams, PITR, and hot partitions |
-| [Amazon SQS Troubleshooting Labs](https://github.com/Waliur003/aws-sqs-troubleshooting-labs) | Queue permissions, message delivery, visibility timeouts, duplicates, FIFO deduplication, DLQs, Lambda integration, and backlogs |
-| `aws-sns-troubleshooting-labs` | SNS publish permissions, subscription confirmation, delivery failures, topic policies, message filtering, and SNS integrations |
-| `aws-eventbridge-troubleshooting-labs` | Event rules, schedules, event patterns, target permissions, DLQs, archives, cross-account events, and EventBridge Pipes |
-| `aws-step-functions-troubleshooting-labs` | State-machine execution failures, task timeouts, JSONPath, Lambda integrations, retry/catch policies, permissions, and execution history |
-
-### Phase 3 — Containers, Kubernetes & Infrastructure as Code
-
-| Troubleshooting Repository | Engineering Focus |
-|---|---|
-| `aws-ecr-troubleshooting-labs` | Docker authentication, image push/pull failures, repository policies, image vulnerabilities, lifecycle management, replication, and signatures |
-| `aws-ecs-troubleshooting-labs` | ECS/Fargate task failures, image pulls, networking, health checks, memory, IAM task roles, secrets, logging, and deployment rollback |
-| `aws-eks-troubleshooting-labs` | EKS cluster access, worker nodes, VPC CNI, workload identity, AWS Load Balancer Controller, EBS CSI, DNS, networking, and autoscaling |
-| `aws-cloudformation-troubleshooting-labs` | CloudFormation template errors, dependency failures, stack creation, rollback, drift detection, updates, deletion, and nested stacks |
-| `aws-terraform-troubleshooting-labs` | Terraform initialization, AWS provider authentication, variables, plans, remote state, locks, resource drift, imports, modules, and safe infrastructure changes |
-
-### Phase 4 — Cloud Security & Advanced Operations
-
-| Troubleshooting Repository | Security & Operations Focus |
-|---|---|
-| `aws-kms-troubleshooting-labs` | KMS key permissions, key policies, encryption/decryption failures, grants, rotation, cross-account access, and encryption context |
-| `aws-secrets-manager-troubleshooting-labs` | Secret retrieval, IAM/KMS permissions, rotation failures, secret versions, application connectivity, and exposure investigations |
-| `aws-guardduty-troubleshooting-labs` | GuardDuty findings, suspicious credentials, EC2/S3/EKS threats, protection coverage, EventBridge integration, and incident response |
-| `aws-config-troubleshooting-labs` | Configuration recording, delivery failures, compliance evaluations, Config rules, aggregators, history, and remediation |
-| `aws-waf-troubleshooting-labs` | WAF blocking behavior, rule matching, IP allowlists, rate-based rules, managed-rule false positives, logging, and bot protection |
-| `aws-cloudfront-troubleshooting-labs` | CloudFront 403/404/502/504 errors, origin access, caching, TLS, custom domains, WAF, signed URLs, and origin failover |
-| `aws-cognito-troubleshooting-labs` | User authentication, app clients, JWT validation, OAuth redirects, authorization, user groups, MFA, and Lambda triggers |
-| `aws-ssm-troubleshooting-labs` | Systems Manager managed nodes, Session Manager, SSM agents, VPC endpoints, Run Command, Parameter Store, patching, and automation |
-| `aws-backup-troubleshooting-labs` | Backup job failures, backup vault permissions, resource assignments, encryption, restores, cross-account/Region copies, retention, and Vault Lock |
-
-### Troubleshooting Methodology
-
-```text
-Failure Simulation
-        |
-        v
-Observe Symptoms
-        |
-        v
-Collect Logs, Metrics & Configuration
-        |
-        v
-Investigate & Isolate Root Cause
-        |
-        v
-Apply Controlled Remediation
-        |
-        v
-Verify System Recovery
-        |
-        v
-Document Findings & Prevention
-        |
-        v
-Clean Up AWS Resources
-```
-
-> **Primary tools:** Ubuntu Linux (WSL2), Bash, AWS CLI v2, Terraform, CloudWatch, CloudTrail, VPC Flow Logs, AWS diagnostic APIs, and service-specific troubleshooting utilities.
-
-> The objective is not simply to complete hundreds of labs, but to develop the ability to explain what failed, why it failed, how to prove the root cause, how to remediate safely, and how to prevent recurrence.
-
-> IAM-related failures are covered throughout service-specific labs rather than in a separate IAM troubleshooting repository.
+> The central repository contains the full troubleshooting roadmap, service-specific repositories, lab documentation, and investigation procedures. Individual labs are at different stages of completion.
 
 ---
 
